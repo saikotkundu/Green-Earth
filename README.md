@@ -1,3 +1,4 @@
+# Q&A
 #### 1) What is the difference between var, let, and const?
 | Terms | var | let | const |
 |----|------|-------|-------|
@@ -36,7 +37,7 @@ Concise syntax for writing functions through function expression was introduced 
 | Syntax | Single/Double quotes & need (+) operator | Only Backticks (`) |
 | Expression | Not Supported | ${} | 
 | Multi-line | Requires \n or multiple string | Native Support |
-| Readability | less readable | More readable |  
+| Readability | less readable | More readable |    
 
 ---
 ## 🔗 Submission
